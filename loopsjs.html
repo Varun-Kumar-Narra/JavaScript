@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>JavaScript Loops</h1>
+<h2>The for Loop</h2>
+<p id="demo"></p>
+<script>
+const cars = ["BMW", "Volvo", "Saab", "Ford", "Fiat", "Audi"];
+let text = "";
+for (let i = 0; i < cars.length; i++) {
+  text += cars[i] + "<br>";
+}
+document.getElementById("demo").innerHTML = text;
+</script>
+
+<h1>JavaScript Loops</h1>
+<h2>The for Loop</h2>
+<p id="demo1"></p>
+<script>
+let text1 = "";
+for (let i = 0; i < 5; i++) {
+  text1 += "The number is " + i + "<br>";
+}
+document.getElementById("demo1").innerHTML = text1;
+</script>
+
+<h2>The While Loop</h2>
+<p id="demo2"></p>
+<script>
+let text2 = "";
+let i = 0;
+while (i < 10) {
+  if(i%2==0)
+  {
+    text2 += "The number is " + i + "<br>";
+  }
+  i++;
+}
+document.getElementById("demo2").innerHTML = text2;
+</script>
+
+<h2>JavaScript Do While Loop</h2>
+<p id="demo3"></p>
+<script>
+let text3 = ""
+let j = 0;
+do {
+  if(j%2!=0)
+  {
+      text3 += "The number is " + j + "<br>";
+  }
+  j++;
+}while (j < 10);  
+document.getElementById("demo3").innerHTML = text3;
+</script>
+
+<h2>The for Loop</h2>
+<p id="demo4"></p>
+<script>
+const Cars = ["BMW", "Volvo", "Saab", "Ford"];
+let k = 0;
+let text4 = "";
+for (;Cars[k];) {
+  text4 += Cars[k] + "<br>";
+  k++;
+}
+document.getElementById("demo4").innerHTML = text4;
+</script>
+
+<h2>The continue Statement</h2>
+<p id="demo5"></p>
+<script>
+let text5 = "";
+loop1: for (let j = 1; j < 5; j++) {
+  loop2: for (let i = 1; i < 5; i++) {
+    if (i === 3) { continue loop2; }
+    text5 += i + "<br>";
+  }
+}
+document.getElementById("demo5").innerHTML = text5;
+</script>
+
+</body>
+</html>

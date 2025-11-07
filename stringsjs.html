@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>JavaScript Strings</h1>
+<p>You can use quotes inside a string, as long as they don't match the quotes surrounding the string.</p>
+<p id="demo"></p>
+<script>
+let answer1 = "It's alright";
+let answer2 = "He is called 'Johnny'";
+let answer3 = 'He is called "Johnny"'; 
+document.getElementById("demo").innerHTML =
+answer1 + "<br>" + answer2 + "<br>" + answer3; 
+</script>
+
+<p>With back-ticks, you can use both single and double quotes inside a string:</p>
+<p id="demo1"></p>
+<script>
+let text1 = `He's often called "Johnny"`;
+document.getElementById("demo1").innerHTML = text1;
+</script>
+
+<p>The escape sequence \" inserts a double quote in a string.</p>
+<p id="demo2"></p>
+<script>
+let text2 = "We\'re the so-called \"Vikings\" from the north.";
+document.getElementById("demo2").innerHTML = text2; 
+</script>
+
+<p id="demo3"></p>
+<script>
+let text3 =
+`The quick
+brown fox
+jumps over
+the lazy dog`;
+document.getElementById("demo3").innerHTML = text3;
+</script>
+
+<h2>Variables in Strings</h2>
+<p id="demo4"></p>
+<script>
+let firstName = "John";
+let lastName = "Doe";
+let text4 = `Welcome ${firstName}, ${lastName}!`;
+document.getElementById("demo4").innerHTML = text4;
+</script>
+
+<h2>Expressions in Strings</h2>
+<p id="demo5"></p>
+<script>
+let price = 10;
+let VAT = 0.25;
+let total = `Total: ${(price * (1 + VAT)).toFixed(2)}`;
+document.getElementById("demo5").innerHTML = total;
+</script>
+
+<p id="demo6"></p>
+<script>
+let header = "Template Strings";
+let tags = ["template strings", "javascript", "es6"];
+let html = `<h2>${header}</h2><ul>`;
+for (const x of tags) {
+  html += `<li>${x}</li>`;
+}
+html += `</ul>`;
+document.getElementById("demo6").innerHTML = html;
+</script>
+
+<h1>JavaScript Strings</h1>
+<h2>The length Property</h2>
+<p>The length of the string is:</p>
+<p id="demo7"></p>
+<p id="demo8"></p>
+<p id="demo9"></p>
+<p id="demo10"></p>
+<p id="demo11"></p>
+<script>
+let text5 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+let text6 = "HELLO WORLD";
+let char = text6.charAt(0);
+let char1 = text6.charCodeAt(0);
+let char2 = text6.at(2);
+let text7 = "Hello";
+let text8 = "World";
+let text9 = text7.concat(" ", text8);
+document.getElementById("demo7").innerHTML = text5.length;
+document.getElementById("demo8").innerHTML = char;
+document.getElementById("demo9").innerHTML = char1;
+document.getElementById("demo10").innerHTML = char2;
+document.getElementById("demo11").innerHTML = text9;
+</script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>JavaScript Nested if</h1>
+<p id="demo"></p>
+<script>
+let age = 16;
+let country = "USA";
+let text = "You can Not drive!";
+if (country == "USA" && age >= 16) {
+  text = "You can drive!";
+}
+document.getElementById("demo").innerHTML = text;
+</script>
+
+<p>A time-based greeting:</p>
+<p id="demo1"></p>
+<script>
+const time = new Date().getHours();
+let greeting;
+if (time < 13) {
+  greeting = "Good morning";
+} else if (time > 12 && time < 19) {
+  greeting = "Good evening";
+} else {
+  greeting = "Good night";
+}
+document.getElementById("demo1").innerHTML = greeting;
+</script>
+
+<h2>JavaScript Math.random()</h2>
+<p id="demo2"></p>
+<script>
+let text1;
+if (Math.random() < 0.5) {
+  text1 = "<a href='https://w3schools.com'>Visit W3Schools</a>";
+} else {
+  text1 = "<a href='https://wwf.org'>Visit WWF</a>";
+}
+document.getElementById("demo2").innerHTML = text1;
+</script>
+
+<h1>JavaScript Ternary Operator</h1>
+<p id="demo3"></p>
+<script>
+let Age = 16;
+let text2 = (Age < 18) ?  "Minor" : "Adult";
+document.getElementById("demo3").innerHTML = text2;
+</script>
+
+<h2>The switch Statement</h2>
+<p id="demo4"></p>
+<script>
+let day;
+let date = new Date().getDay();
+switch (date) {
+  case 0:
+    day = "Sunday";
+    break;
+  case 1:
+    day = "Monday";
+    break;
+  case 2:
+    day = "Tuesday";
+    break;
+  case 3:
+    day = "Wednesday";
+    break;
+  case 4:
+    day = "Thursday";
+    break;
+  case 5:
+    day = "Friday";
+    break;
+  case  6:
+    day = "Saturday";
+}
+document.getElementById("demo4").innerHTML = "Today is " + day;
+</script>
+
+<p>In this example, case 4 and 5 share the same code block, and 0 and 6 share another code block:</p>
+
+<p id="demo5"></p>
+<script>
+let text3;
+switch (new Date().getDay()) {
+  case 4:
+  case 5:
+    text3 = "Soon it is Weekend";
+    break;
+  case 1:
+  case 2:
+  case 3:
+    text3 = "Still it is Weekday";
+    break;
+  case 0:
+  case 6:
+    text3 = "It is Weekend";
+    break;
+  default:
+    text3 = "Looking forward to the Weekend";
+}
+document.getElementById("demo5").innerHTML = text3;
+</script>
+
+<h1>JavaScript Boolean</h1>
+<h2>Use Case: While Loop</h2>
+<p id="demo6"></p>
+<script>
+let text4 = "";
+let i = 1;
+while (i < 10) {
+  text4 += i;
+  i++;
+}
+document.getElementById("demo6").innerHTML = text4;
+</script>
+
+<h1>JavaScript Booleans</h1>
+<p>Display the value of Boolean(10 > 9):</p>
+<p id="demo7"></p>
+<script>
+document.getElementById("demo7").innerHTML = Boolean(10 > 9);
+</script>
+
+<p id="demo8"></p>
+<script>
+document.getElementById("demo8").innerHTML =
+"100 is " + Boolean(100) + "<br>" +
+"3.14 is " + Boolean(3.14) + "<br>" +
+"-15 is " + Boolean(-15) + "<br>" +
+'"Hello" is ' + Boolean("Hello") + "<br>" +
+"'false' is " + Boolean('false') + "<br>" +
+"(1 + 7 + 3.14) is " + Boolean(1 + 7 + 3.14);
+</script>
+
+</body>
+</html>

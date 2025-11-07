@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>JavaScript Types</h1>
+<p>JavaScript has 8 types which are displayed below.</p>
+<p id="demo"></p>
+<script>
+// String
+let color = "Yellow";
+let lastName = "Johnson";
+// Number
+let length = 16;
+let weight = 7.5;
+// BigInt
+let a = 1234567890123456789012345n;
+let b = BigInt(1234567890123456789012345)
+// Boolean
+let c = true;
+let d = false;
+// Object
+const person = {firstName:"John", lastName:"Doe"};
+// Array object
+const cars = ["Saab", "Volvo", "BMW"];
+// Date object
+const date = new Date("2022-03-25");
+// Undefined
+let e;
+let f;
+// Null
+let g = null;
+let h = null;
+// Symbol
+const x = Symbol();
+const y = Symbol();
+document.getElementById("demo").innerText = 
+"Type of color "+ typeof color + " Value of color " + color +"\n"+
+"Type of lastName "+ typeof lastName + " Value of lastName " + lastName +"\n"+
+"Type of length "+ typeof length + " Value of length " + length +"\n"+
+"Type of weight "+ typeof weight + " Value of weight " + weight +"\n"+
+"Type of a "+ typeof a + " Value of a " + a +"\n"+
+"Type of b "+ typeof b + " Value of b " + b +"\n"+
+"Type of c "+ typeof c + " Value of c " + c +"\n"+
+"Type of d "+ typeof d + " Value of d " + d +"\n"+
+"Type of person "+ typeof person + " Values of person " + JSON.stringify(person) +"\n"+
+"Type of cars "+ typeof cars + " Values of cars " + cars.join(", ") +"\n"+
+"Type of date "+ typeof date + " Value of date " + date +"\n"+
+"Type of e "+ typeof e + " Value of e " + e +"\n"+
+"Type of f "+ typeof f + " Value of f " + f +"\n"+
+"Type of g "+ typeof g + " Value of g " + g +"\n"+
+"Type of h "+ typeof h + " Value of h " + h +"\n"+
+"Type of x "+ typeof x + " Value of x " + String(x) +"\n"+
+"Type of y "+ typeof y + " Value of y " + String(y);
+</script>
+
+
+<h1>JavaScript Operators</h1>
+<h2>The typeof Operator</h2>
+<p>The typeof operator returns the type of a variable or an expression.</p>
+<p id="demo1"></p>
+<script>
+document.getElementById("demo1").innerHTML = 
+typeof "" + "<br>" +
+typeof "John" + "<br>" + 
+typeof "John Doe";
+</script>
+
+<h1>JavaScript Data Types</h1>
+<h2>JavaScript Numbers</h2>
+<p>Extra large or extra small numbers can be written with scientific (exponential) notation:</p>
+<p id="demo2"></p>
+<script>
+let i = 123e5;
+let j = 123e-5;
+document.getElementById("demo2").innerHTML =
+i + "<br>" + j;
+</script>
+
+</body>
+</html>
+
+

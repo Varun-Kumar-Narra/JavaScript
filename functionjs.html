@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>JavaScript Functions</h1>
+<p>Call a function to compute the product of p1 and p2 and return the result:</p>
+<p id="demo"></p>
+<script>
+// Function to compute the product of p1 and p2
+function myFunction(p1, p2) {
+  return p1 * p2;
+}
+let result = myFunction(4, 3);
+document.getElementById("demo").innerHTML = "The result is: " + result;
+</script>
+
+<p id="demo1"></p>
+<script>
+// myFunction computes the product of a and b
+let myFunction1 = function(a, b) {return a * b};
+let result1 = myFunction1(4, 3);
+document.getElementById("demo1").innerHTML = "The product is: " + result1;
+</script>
+
+<h2>The Arrow Function</h2>
+<p>This example shows the syntax of an Arrow Function, and how to use it.</p>
+<p id="demo2"></p>
+<script>
+// myFunction computes the product of a and b
+myFunction2 = (a, b) => a * b;
+let result2 = myFunction2(4, 5);
+document.getElementById("demo2").innerHTML = "The product is: " + result2;
+</script>
+
+<h2>The Rest Parameter</h2>
+<p>The rest parameter (...) allows a function to treat an indefinite number of arguments as an array:</p>
+<p id="demo3"></p>
+<script>
+function sum(...args) {
+  let sum = 0;
+  for (let arg of args) sum += arg;
+  return sum;
+}
+let x = sum(4, 9, 16, 25, 29, 100, 66, 77);
+document.getElementById("demo3").innerHTML = x;
+</script>
+
+<p>Finding the largest number.</p>
+<p id="demo4"></p>
+<script>
+function findMax() {
+  let max = -Infinity;
+  for(let i = 0; i < arguments.length; i++) {
+    if (arguments[i] > max) {
+      max = arguments[i];
+    }
+  }
+  return max;
+} 
+document.getElementById("demo4").innerHTML = findMax(4, 5, 6);
+</script>
+
+<p>Sum of all arguments:</p>
+<p id="demo5"></p>
+<script>
+function sumAll() {
+  let sum = 0;
+  for(let i = 0; i < arguments.length; i++) {
+    sum += arguments[i];
+  }
+  return sum;
+}
+document.getElementById("demo5").innerHTML = sumAll(1, 123, 500, 115, 44, 88);
+</script>
+
+<h2>The Arrow Function</h2>
+<p>This example shows the syntax of an Arrow Function, and how to use it.</p>
+<p id="demo6"></p>
+<script>
+let hello = () => {
+  return "Hello World!";
+}
+document.getElementById("demo6").innerHTML = hello();
+</script>
+
+</body>
+</html>
